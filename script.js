@@ -9,7 +9,7 @@ movieForm.addEventListener("submit", (e) => {
   e.preventDefault();
   let searchText = searchInput.value.trim();
   if (!searchText) return;
-  console.log(searchText);
+  //console.log(searchText);
   searchMovie(searchText);
 });
 
