@@ -9,9 +9,9 @@ if (imbdID) {
 }
 
 async function searchMovie(imbdID) {
-  let response = await fetch(`http://www.omdbapi.com/?apikey=eb581004&i=${imbdID}&plot=full`)
+  let response = await fetch(`https://www.omdbapi.com/?apikey=eb581004&i=${imbdID}&plot=full`)
   let data = await response.json()
-  console.log(data)
+  //console.log(data)
    if (data.Response === "True") {
      showMovieDetails(data)
    } else {
