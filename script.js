@@ -1,5 +1,5 @@
 //API="http://www.omdbapi.com/?apikey=[yourkey]&"
-API = "http://www.omdbapi.com/?apikey=eb581004&t=avenger";
+API = "https://www.omdbapi.com/?apikey=eb581004&t=avenger";
 
 const movieForm = document.querySelector("#movie-form");
 const searchInput = document.querySelector("#search-input");
@@ -17,7 +17,7 @@ async function searchMovie(searchText) {
     movieHouse.innerHTML="<p>Wait data is loading...</p>"
   
   let response = await fetch(
-    `http://www.omdbapi.com/?apikey=eb581004&s=${encodeURIComponent(searchText)}`,
+    `https://www.omdbapi.com/?apikey=eb581004&s=${encodeURIComponent(searchText)}`,
   );
   let data = await response.json();
   if (data.Response === "True") {
